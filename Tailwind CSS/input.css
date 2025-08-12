@@ -1,0 +1,51 @@
+@import "tailwindcss";
+ .container-1{
+    background-image: url('Images/hero-v2-desktop.webp');
+    background-size: cover;
+    background-position: center;
+   background-repeat:no-repeat;
+   height: 100vh;
+   display: flex;
+ }
+ .brand{
+  font-family:'Cooper_Medium_BT';
+  font-size:30px;
+ }
+.check{
+  width:auto;
+  height: 25px;
+}
+.container-2{
+  background-image: url('Images/intro-background.webp');
+  height: 100%;
+  display: flex;
+  background-size: cover;
+}
+
+@media(max-width: 768px) {
+  .container-1 p h1 a{
+    font-size: 1rem;
+  }
+  .container-1{
+    height: 100%;
+  }
+  .hero-block{
+    padding-top: 20px;
+    margin-left: 30px;
+  }
+  .block-2{
+    padding: 50px;
+    text-align: center;
+  }
+  .block-3{
+    flex-direction: column;
+    margin: auto;
+  }
+  .block-4{
+    text-align: center;
+    padding: 0 50px 0 50px;
+  }
+  .block-2-text{
+    margin: 10px 50px;
+  }
+}

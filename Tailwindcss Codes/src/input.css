@@ -1,0 +1,10 @@
+@import "tailwindcss";
+ .container-1{
+    background-image: url('hero-v2-desktop.webp');
+    background-size: cover;
+   background-repeat:no-repeat;
+   height: 100vh;
+ }
+ .hero-text{
+   line-break: 10px;
+ }
